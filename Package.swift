@@ -21,8 +21,8 @@ let package = Package(
             linkerSettings: [ .linkedFramework("SystemConfiguration") ]),
         .binaryTarget(
             name: "SwoirenbergFramework",
-            url: "https://github.com/Swoir/Swoirenberg/releases/download/v1.0.0-2/Swoirenberg.xcframework.zip",
-            checksum: "543e1bbaa8f89fcf1940b6d602c4cee87bfd4c3b2ab022a54a139f8697df6418"),
+            url: "https://github.com/Swoir/Swoirenberg/releases/download/poc-reqwest-1/Swoirenberg.xcframework.zip",
+            checksum: "8511ec4c031c008ce8475055927159c09f948fb5745e72378fac7920dc029fce"),
         .testTarget(
             name: "SwoirenbergTests",
             dependencies: ["Swoirenberg"],
