@@ -12,6 +12,10 @@ Swoirenberg is a Swift library for creating and verifying proofs using [Barreten
 - iOS with architectures: `arm64`
 - macOS with architectures: `arm64`
 
+### SRS
+
+`setup_srs` and `setup_srs_from_bytecode` read the SRS from the file at `srs_path`. The framework does not download it. Pass the path of a `.dat` file holding the start of Aztec's [g1.dat](https://crs.aztec.network/g1.dat), 64 bytes per point.
+
 ## Installation
 
 ### Build
