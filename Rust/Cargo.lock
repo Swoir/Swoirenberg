@@ -1734,7 +1734,7 @@ dependencies = [
 [[package]]
 name = "noir_rs"
 version = "1.0.0"
-source = "git+https://github.com/zkpassport/noir_rs.git?rev=412dbe9240fc378be381c30e071a252cc6c6f2ac#412dbe9240fc378be381c30e071a252cc6c6f2ac"
+source = "git+https://github.com/zkpassport/noir_rs.git?tag=v1.0.0-2#a37e539bb89227847c0ca1d6351a22940a16e057"
 dependencies = [
  "acvm",
  "acvm_blackbox_solver",
