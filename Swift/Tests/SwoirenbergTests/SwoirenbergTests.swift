@@ -8,7 +8,7 @@ final class SwoirenbergTests: XCTestCase {
         let witnessMap = ["0x3", "0x5", "0xf"]
 
         // let num_points = try Swoirenberg.setup_srs_from_bytecode(bytecode: circuitBytecode)
-        let num_points = try Swoirenberg.setup_srs(circuit_size: 500)
+        let num_points = try Swoirenberg.setup_srs(circuit_size: 500, srs_path: TestSRS.path(circuitSize: 500))
 
         let vkey = try Swoirenberg.get_verification_key(bytecode: circuitBytecode, proof_type: "ultra_honk")
         let proof = try Swoirenberg.prove(bytecode: circuitBytecode, witnessMap: witnessMap, proof_type: "ultra_honk", vkey: vkey)
@@ -26,7 +26,7 @@ final class SwoirenbergTests: XCTestCase {
         let witnessMap = ["0x3", "0x5", "0xf"]
 
         //let num_points = try Swoirenberg.setup_srs_from_bytecode(bytecode: circuitBytecode)
-        let num_points = try Swoirenberg.setup_srs(circuit_size: 500)
+        let num_points = try Swoirenberg.setup_srs(circuit_size: 500, srs_path: TestSRS.path(circuitSize: 500))
 
         let vkey = try Swoirenberg.get_verification_key(bytecode: circuitBytecode, proof_type: "ultra_honk_keccak")
         let proof = try Swoirenberg.prove(bytecode: circuitBytecode, witnessMap: witnessMap, proof_type: "ultra_honk_keccak", vkey: vkey)
